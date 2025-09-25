@@ -1,0 +1,21 @@
+PS C:\Windows\system32> cd "C:\Users\Nicolle Briceño\prueba-yourstore\k6"
+PS C:\Users\Nicolle Briceño\prueba-yourstore\k6> k6 run scriptEscala.js
+
+         /\      Grafana   /‾‾/
+    /\  /  \     |\  __   /  /
+   /  \/    \    | |/ /  /   ‾‾\
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/
+
+     execution: local
+        script: scriptEscala.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 1000 max VUs, 4m0s max duration (incl. graceful stop):
+              * default: Up to 1000 looping VUs for 3m30s over 7 stages (gracefulRampDown: 30s, gracefulStop: 30s)
+
+WARN[0000] Error from API server                         error="listen tcp 127.0.0.1:6565: bind: Solo se permite un uso de cada dirección de socket (protocolo/dirección de red/puerto)"
+
+running (0m10.7s), 0036/1000 VUs, 103 complete and 0 interrupted iterations
+default   [>-------------------------------------] 0036/1000 VUs  0m10.7s/3m30.0s
+

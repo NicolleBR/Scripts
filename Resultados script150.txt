@@ -1,0 +1,82 @@
+>> k6 run script150.js
+>>
+
+         /\      Grafana   /‾‾/
+    /\  /  \     |\  __   /  /
+   /  \/    \    | |/ /  /   ‾‾\
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/
+
+     execution: local
+        script: script150.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 150 max VUs, 2m30s max duration (incl. graceful stop):
+              * default: 150 looping VUs for 2m0s (gracefulStop: 30s)
+
+
+
+  █ TOTAL RESULTS
+
+    HTTP
+    http_req_duration..............: avg=335.39ms min=199.43ms med=275.79ms max=1.4s p(90)=546.98ms p(95)=622.32ms
+      { expected_response:true }...: avg=335.39ms min=199.43ms med=275.79ms max=1.4s p(90)=546.98ms p(95)=622.32ms
+    http_req_failed................: 0.00%  0 out of 21652
+    http_reqs......................: 21652  178.325177/s
+
+    EXECUTION
+    iteration_duration.............: avg=1.67s    min=1.4s     med=1.64s    max=2.7s p(90)=1.91s    p(95)=1.97s
+    iterations.....................: 10826  89.162588/s
+    vus............................: 114    min=114        max=150
+    vus_max........................: 150    min=150        max=150
+
+    NETWORK
+    data_received..................: 126 MB 1.0 MB/s
+    data_sent......................: 4.0 MB 33 kB/s
+
+
+
+running (2m01.4s), 000/150 VUs, 10826 complete and 0 interrupted iterations
+default ✓ [======================================] 150 VUs  2m0s
+
+         /\      Grafana   /‾‾/
+    /\  /  \     |\  __   /  /
+   /  \/    \    | |/ /  /   ‾‾\
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/
+
+     execution: local
+        script: script150.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 150 max VUs, 2m30s max duration (incl. graceful stop):
+              * default: 150 looping VUs for 2m0s (gracefulStop: 30s)
+
+WARN[0060] Request Failed                                error="request timeout"
+WARN[0120] Request Failed                                error="Post \"https://fakestoreapi.com/products\": request timeout"
+
+
+  █ TOTAL RESULTS
+
+    HTTP
+    http_req_duration..............: avg=520.36ms min=201.02ms med=301.62ms max=1m0s   p(90)=779.76ms p(95)=1.2s
+      { expected_response:true }...: avg=514.01ms min=201.02ms med=301.57ms max=25.24s p(90)=779.24ms p(95)=1.2s
+    http_req_failed................: 0.01%  2 out of 18500
+    http_reqs......................: 18500  129.452129/s
+
+    EXECUTION
+    iteration_duration.............: avg=2.04s    min=1.4s     med=1.67s    max=2m1s   p(90)=2.51s    p(95)=3.79s
+    iterations.....................: 9250   64.726064/s
+    vus............................: 1      min=1          max=150
+    vus_max........................: 150    min=150        max=150
+
+    NETWORK
+    data_received..................: 108 MB 755 kB/s
+    data_sent......................: 3.4 MB 24 kB/s
+
+
+
+
+running (2m22.9s), 000/150 VUs, 9250 complete and 0 interrupted iterations
+default ✓ [======================================] 150 VUs  2m0s
+PS C:\Users\Nicolle Briceño\prueba-yourstore\k6>
